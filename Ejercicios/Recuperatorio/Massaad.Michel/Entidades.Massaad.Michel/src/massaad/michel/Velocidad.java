@@ -1,0 +1,13 @@
+package massaad.michel;
+
+/**
+* Código generado por la app UXFtoJava by Charly Cimino
+* @see https://github.com/CharlyCimino/uxf-to-java
+*/
+public enum Velocidad {
+
+    RPM_33,
+    RPM_45,
+    RPM_78;
+
+}

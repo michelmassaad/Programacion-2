@@ -1,0 +1,55 @@
+<diagram program="umletino" version="15.1"><zoom_level>8</zoom_level><element><id>UMLClass</id><coordinates><x>464</x><y>64</y><w>72</w><h>96</h></coordinates><panel_attributes>&lt;&lt;enum&gt;&gt;
+Rangos
+--
+AZAFATA
+COCINERO
+MAQUINISTA
+CLIENTE</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>72</x><y>48</y><w>280</w><h>208</h></coordinates><panel_attributes>Pasajero
+--
+- apellido: String
+- nombre: String
+- rango: Rangos
+--
++ Pasajero()
++ Pasajero(String)
++ Pasajero(String, String)
++ Pasajero(String, String,Rangos)
++ getApellido(): String
++ getNombre(): String
++ getRango(): Rangos
+__+ sonIguales(Pasajero, Pasajero): boolean__
++ toString(): String
++ equals(Object): boolean
++ hashCode(): int
+</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>80</x><y>296</y><w>232</w><h>184</h></coordinates><panel_attributes>/Tren/
+--
+# cantidadMaximaPasajeros: int
+# destino: String
+# motorEncendido: boolean
+--
++ Tren(int, String)
++ getCantidadMaximaPasajeros(): int
++ getMotorEncendido(): boolean
++ setMotorEncendido(boolean): void
++ getDestino(): String
+/+ getPasajeros(): ArrayList&lt;Pasajero&gt;/
++ agregar(Pasajero): void
+__+ sonIguales(Pasajero,Tren): boolean__
++ toString(): String</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>424</x><y>288</y><w>184</w><h>88</h></coordinates><panel_attributes>TrenElectrico
+--
+# pasajeros: ArrayList&lt;Pasajero&gt;
+--
++ TrenElectrico(int, String)
++ getPasajeros(): ArrayList&lt;Pasajero&gt;
++ toString(): String
++ getDestino(): String</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>424</x><y>408</y><w>184</w><h>104</h></coordinates><panel_attributes>TrenBala
+--
+# cantidadElectroimanes: int
+# pasajeros: ArrayList&lt;Pasajero&gt;
+--
++ TrenBala(int, String, int)
++ getPasajeros(): ArrayList&lt;Pasajero&gt;
++ toString(): String
++ getDestino(): String</panel_attributes><additional_attributes></additional_attributes></element><element><id>Relation</id><coordinates><x>304</x><y>312</y><w>136</w><h>48</h></coordinates><panel_attributes>lt=&lt;&lt;-
+m1=*</panel_attributes><additional_attributes>10;30;150;10</additional_attributes></element><element><id>Relation</id><coordinates><x>304</x><y>424</y><w>136</w><h>40</h></coordinates><panel_attributes>lt=&lt;&lt;-
+m1=*</panel_attributes><additional_attributes>10;10;150;30</additional_attributes></element><element><id>Relation</id><coordinates><x>344</x><y>80</y><w>136</w><h>24</h></coordinates><panel_attributes>lt=&lt;-</panel_attributes><additional_attributes>150;10;10;10</additional_attributes></element><element><id>Relation</id><coordinates><x>160</x><y>248</y><w>24</w><h>64</h></coordinates><panel_attributes>lt=&lt;-</panel_attributes><additional_attributes>10;10;10;60</additional_attributes></element></diagram>
